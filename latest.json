@@ -1,0 +1,13 @@
+{
+  "versionCode": 15,
+  "versionName": "1.2.2",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.2.2/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.2.2/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "e695f12548366aafcbe70ac46fc696f76267f2077d44d6aa24f2610e45b71467",
+  "releaseNotes": "修复离车打开App误亮底盘灯并接入jsDelivr多镜像高速更新 (v1.2.2)"
+}
