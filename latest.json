@@ -1,0 +1,13 @@
+{
+  "versionCode": 17,
+  "versionName": "1.3.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.3.0/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.3.0/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "92af5305333766b1109874912919f2e7281bd4fbe6d2cc21d3990603c115d631",
+  "releaseNotes": "v1.3.0：新增自定义灯效编排器 + 5款全新主题灯效（篝火/潮汐/晚霞/流星/安全车）"
+}
