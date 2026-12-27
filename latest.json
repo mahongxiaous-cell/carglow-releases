@@ -1,0 +1,13 @@
+{
+  "versionCode": 16,
+  "versionName": "1.2.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.2.3/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.2.3/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "30bf77e2050c6c4976e3fd6f28fd8738ad157f86760a004cb12cf7d7d285e737",
+  "releaseNotes": "修复SU7车内GPS无定位(接入FUSED融合定位+50m精度适配)与解锁上车未自动亮灯 (v1.2.3)"
+}
