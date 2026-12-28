@@ -1,0 +1,13 @@
+{
+  "versionCode": 18,
+  "versionName": "1.3.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.3.1/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.3.1/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "1d5a679f3122a23eb6221a22209da9eb96547d215e44c28366eb25219f4f8e43",
+  "releaseNotes": "v1.3.1：修复小米平板/澎湃OS无定位问题（支持卫星+高精度融合+网络+共享四路定位与位移测速）"
+}
