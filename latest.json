@@ -1,0 +1,13 @@
+{
+  "versionCode": 19,
+  "versionName": "1.4.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.4.0/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.4.0/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "8a9ec7b57303710e705e0368e755963958c0d7a397b42f8362162fae55458473",
+  "releaseNotes": "v1.4.0：底盘灯状态实时同步 + 解锁后二次硬件复检必亮 + 锁车可调延时熄灯 + 手动关灯防反抢"
+}
