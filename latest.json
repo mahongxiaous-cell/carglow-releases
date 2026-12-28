@@ -1,0 +1,13 @@
+{
+  "versionCode": 20,
+  "versionName": "1.5.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.5.0/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.5.0/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "afa7a214e4e02c27c33efbf933a68625c4c74be2ff08949527307eae5de7352a",
+  "releaseNotes": "v1.5.0：双端新增起步0秒极速抢断熄灯 + 2秒快速驻停 + 丝滑渐亮渐暗过渡 + iOS 4G秒关云端优化"
+}
