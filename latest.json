@@ -1,0 +1,13 @@
+{
+  "versionCode": 25,
+  "versionName": "1.6.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.6.3/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.6.3/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "a3d67d5704faa9e355f1434a86a549978f6db5a58d76515dea988bacfe7f9474",
+  "releaseNotes": "fix(imu): guard initial zero timestamp on first launch cooldown check"
+}
