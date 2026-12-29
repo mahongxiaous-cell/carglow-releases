@@ -1,0 +1,13 @@
+{
+  "versionCode": 22,
+  "versionName": "1.6.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.6.0/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.6.0/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "23a2ea73fda71221d9618dc7f3f9abea9f3d6e4a2bbee3aca0b74374f25e3b28",
+  "releaseNotes": "feat(license-server): upgrade to v2.0 Light/Dark SaaS console and public /download page"
+}
