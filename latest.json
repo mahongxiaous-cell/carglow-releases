@@ -1,0 +1,13 @@
+{
+  "versionCode": 21,
+  "versionName": "1.5.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.5.1/CarGlow-latest.apk",
+  "fallbackApkUrls": [
+    "https://fastly.jsdelivr.net/gh/mahongxiaous-cell/carglow-releases@v1.5.1/CarGlow-latest.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk",
+    "https://raw.githubusercontent.com/mahongxiaous-cell/carglow-releases/main/CarGlow-latest.apk"
+  ],
+  "sha256": "def39d253934343944664aee8ca8b59e9be3ec74c14ef2476c2a995d8a0f5fc0",
+  "releaseNotes": "v1.5.1：修复渐暗熄灯后杀后台重启可能卡在1%亮度问题（双端持久化目标亮度）+ iOS诊断页显示版本号"
+}
